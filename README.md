@@ -53,7 +53,7 @@ The Power BI dashboard includes:
 - Distribution of rider types
 
  **Dashboard Preview:**  
-![Power BI Dashboard](dashboard_preview.png)
+![Power BI Dashboard](dashboard_preview.PNG)
 
 ---
 
